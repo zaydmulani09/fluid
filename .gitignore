@@ -1,0 +1,6 @@
+CONTEXT.md
+PROMPT_ENGINEER_HANDOFF.md
+serve.py
+.DS_Store
+node_modules/
+.claude/
