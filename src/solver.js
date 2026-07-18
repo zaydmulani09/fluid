@@ -1,6 +1,6 @@
 export const SIM_RESOLUTION = 256;
 export const VORTICITY_CONFINEMENT = 30.0;
-export const DYE_RESOLUTION = 512;
+export const DYE_RESOLUTION = 1024;
 export const SPLAT_FORCE    = 6000;
 export const SPLAT_RADIUS   = 0.0025;
 
